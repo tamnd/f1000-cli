@@ -1,0 +1,10 @@
+title       = "f1000"
+baseURL     = "https://f1000-cli.tamnd.com/"
+description = "A command line for f1000."
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/f1000-cli"
